@@ -1,0 +1,14 @@
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\CraciunG_tema04.exe.config
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\CraciunG_tema04.exe
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\CraciunG_tema04.pdb
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.dll
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.GLControl.dll
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.pdb
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.xml
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\bin\Debug\OpenTK.GLControl.xml
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\obj\Debug\CraciunG_tema04.csproj.AssemblyReference.cache
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\obj\Debug\CraciunG_tema04.csproj.CoreCompileInputs.cache
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\obj\Debug\CraciunG.2C66175E.Up2Date
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\obj\Debug\CraciunG_tema04.exe
+C:\Users\Craciun Wagie\Desktop\anon\Scoala\EGC\tema04\CraciunG_tema04\obj\Debug\CraciunG_tema04.pdb
